@@ -1,0 +1,1 @@
+{"schema":"sci-key-claim/0.1","public_key":{"kty":"OKP","crv":"Ed25519","x":"hpKIWgqA7CZvN8f0qekZ98Fs0yii_61g0bgL6jN-VH0"},"account":{"type":"github","id":"azaho"},"expires":"2027-02-26T06:20:52Z","name":"Andrii Zahorodnii"}
