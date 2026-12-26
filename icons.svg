@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="mail" viewBox="0 0 24 24">
+    <rect x="2" y="4.5" width="20" height="15" rx="2.5"></rect><path d="m3 6 9 7 9-7"></path>
+  </symbol>
+  <symbol id="document" viewBox="0 0 24 24">
+    <path d="M14 2H6a2 2 0 0 0-2 2v16q0 2 2 2h12q2 0 2-2V8Z M14 2v6h6M8 12h8m-8 4h6"></path>
+  </symbol>
+  <symbol id="github" viewBox="0 0 24 24">
+    <path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.47.11-3.08 0 0 .98-.32 3.2 1.19a11.4 11.4 0 0 1 5.82 0c2.22-1.51 3.19-1.19 3.19-1.19.64 1.61.24 2.79.12 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.18c0 .31.2.67.79.56A11.6 11.6 0 0 0 12 .7Z"></path>
+  </symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24">
+    <path fill="currentColor" fill-rule="evenodd" stroke="none" d="M4 1.5h16a2.5 2.5 0 0 1 2.5 2.5v16a2.5 2.5 0 0 1-2.5 2.5H4A2.5 2.5 0 0 1 1.5 20V4A2.5 2.5 0 0 1 4 1.5ZM5 9h3v10H5Zm1.5-4.9a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5ZM10 9h2.9v1.35h.04c.47-.83 1.4-1.61 2.96-1.61 3.1 0 3.6 2.04 3.6 4.75V19h-3v-5.04c0-1.1-.05-2.57-1.66-2.57-1.7 0-1.84 1.32-1.84 2.49V19h-3Z"></path>
+  </symbol>
+  <symbol id="scholar" viewBox="0 0 24 24">
+    <path d="m1 9 11-5 11 5-11 5zM5 11v5q7 6 14 0v-5M22.5 10v7"></path>
+  </symbol>
+  <symbol id="writing" viewBox="0 0 24 24">
+    <path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"></path>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24">
+    <path d="M5 19 19 5M6 5h13v13"></path>
+  </symbol>
+  <symbol id="globe" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4.5" ry="10"></ellipse><path d="M2 12h20"></path>
+  </symbol>
+</svg>

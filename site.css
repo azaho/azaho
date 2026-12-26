@@ -1,0 +1,173 @@
+:root {
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ink: #172233;
+  --text: #253448;
+  --muted: #536276;
+  --accent: #155bc5;
+  --line: #dce3ec;
+  --figure: 238px;
+  --gap: 40px;
+}
+
+* { box-sizing: border-box }
+body, p, h1, h2, h3, figure { margin: 0 }
+body {
+  color: var(--ink);
+  font: 15px/1.52 var(--sans);
+  background: white;
+  -webkit-font-smoothing: antialiased;
+}
+main { width: min(932px, 100% - 72px); margin: 0 auto; padding: 34px 0 22px }
+a { color: var(--accent); text-decoration: none; text-underline-offset: 3px }
+a:hover { text-decoration: underline }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
+svg {
+  width: 1em;
+  height: 1em;
+  flex: none;
+  vertical-align: middle;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+h1 { font-size: 27px; letter-spacing: -.045em; line-height: 1.15; font-weight: 650 }
+h2 { font-size: 19px; line-height: 26px; font-weight: 625; letter-spacing: -.025em }
+h3 { font-size: 16px; line-height: 1.34; font-weight: 610; letter-spacing: -.015em; text-wrap: pretty }
+strong { font-weight: 550; color: var(--text) }
+.section-title { display: flex; align-items: center; gap: 16px }
+.section-title::after { content: ""; height: 1px; background: var(--line); flex: 1 }
+
+/* Shared header */
+header, nav, nav a, .email, .links, .links a { display: flex; align-items: center }
+header { justify-content: space-between; gap: 18px; padding-bottom: 19px; border-bottom: 1px solid var(--line) }
+h1 a, nav a { color: inherit }
+h1 a:hover { text-decoration: none }
+nav a:hover { text-decoration: none; color: var(--accent) }
+.email { gap: 6px; color: var(--muted); font: 13px/20px var(--sans); margin-top: 5px; white-space: nowrap; user-select: all }
+.email svg, .links svg { font-size: 14px }
+nav, .links { gap: 18px; flex-wrap: wrap; font: 500 13px/20px var(--sans) }
+nav a { gap: 6px; min-height: 28px; white-space: nowrap }
+nav svg { font-size: 16px }
+nav .scholar svg { font-size: 18px }
+nav .writing { background: var(--accent); color: white; border-radius: 5px; padding: 0 11px; min-height: 31px }
+nav .writing:hover { background: #153f92; color: white }
+
+/* Introduction */
+.intro { display: grid; align-items: center; gap: 54px; margin: 25px 0 30px; grid-template-columns: 1fr 250px }
+.portrait { grid-area: 1/2; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 8px }
+.bio { color: var(--text); text-wrap: pretty }
+.bio a { font-weight: 500 }
+.bio .highlights { color: var(--muted); font-size: 13.5px; margin-top: 12px }
+
+/* Writing */
+#writing { margin-bottom: 22px; scroll-margin: 28px }
+.pieces { list-style: none; margin: 9px 0 0; padding: 0 }
+.pieces a {
+  display: grid;
+  grid-template-columns: 58px 1fr 66px;
+  column-gap: 12px;
+  align-items: baseline;
+  padding: 8px 0;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 525;
+  line-height: 1.4;
+  letter-spacing: -.01em;
+}
+.pieces time, .pieces .medium {
+  font: 400 13px/1.45 var(--sans);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+.pieces .medium { display: flex; align-items: center; justify-content: flex-end; gap: 8px; font-size: 12px }
+.pieces svg { color: var(--accent); width: 14px; height: 14px }
+.pieces a:not([target]) svg { transform: rotate(45deg) }
+.pieces a:hover, .pieces a:focus-visible { color: var(--accent); text-decoration: none }
+.pieces a:hover span:first-of-type { text-decoration: underline; text-decoration-thickness: 1px }
+
+/* Projects */
+.list article { display: grid; grid-template-columns: var(--figure) 1fr; gap: var(--gap); align-items: center; padding: 20px 0 }
+.list article + article { border-top: 1px solid var(--line) }
+.info p { color: var(--muted); font-size: 14px; line-height: 1.48; text-wrap: pretty; margin-top: 6px }
+.links { margin-top: 7px; gap: 2px 16px }
+.links a { min-height: 23px; gap: 5px; white-space: nowrap }
+figure { width: 100%; max-width: 320px; justify-self: center; font: 11px/1.35 var(--sans) }
+figure > a { display: block }
+figure img, video { display: block; width: 100%; height: auto }
+figure > a > img, video { max-height: 142px; object-fit: contain }
+video { border-radius: 4px; background: #131518; aspect-ratio: 16/9 }
+figcaption { margin-top: 6px }
+figcaption a { color: var(--muted) }
+
+/* The two transit panels span y=90..410 in the original 1235 × 964 figure. */
+.sci-figure-crop { aspect-ratio: 1235/320; overflow: hidden }
+.sci-figure-crop img { max-height: none; transform: translateY(-9.3361%) }
+.sci-figure-license a { font-size: 10px; text-decoration: underline; white-space: nowrap }
+
+/* Show the expertise row of Fig. 3B, x=0..272 and y=318..426. */
+.brain-maps { overflow: hidden; aspect-ratio: 272/108 }
+.brain-maps img { width: calc(100% * 772 / 272); max-height: none; transform: translateY(calc(-100% * 318 / 426)) }
+.expertise figcaption { font-size: 10px; text-align: center }
+
+/* Thesis setup and response distributions */
+.neural { display: grid; align-items: center; grid-template-columns: 1fr 37%; gap: 4% }
+.neural a:first-child img { clip-path: polygon(7% 0, 100% 0, 100% 100%, 0 100%, 0 14%, 7% 14%) }
+.neural a + a { color: var(--text); font: 8px/1.3 var(--sans); text-align: center; container-type: inline-size }
+.neural a + a img { max-height: none; margin: 4px auto; width: min(80%, 68px) }
+.neural span { display: block; font-size: 9cqi; white-space: nowrap }
+.neural span + img + span { display: flex; justify-content: space-between; margin-left: 12%; font-size: 7cqi }
+.neural span span { font-size: inherit }
+
+/* Essay */
+.prose { max-width: 668px; margin: 32px auto }
+.byline { font-size: 13px; color: var(--muted); margin-bottom: 7px; word-spacing: 4px }
+.prose h2 { font-size: 25px; line-height: 1.25; letter-spacing: -.034em; text-wrap: balance }
+.prose p { font-size: 16px; line-height: 1.65; color: var(--text); margin-top: 15px; text-wrap: pretty }
+.prose p.note { font-size: 14px; line-height: 1.55; color: var(--muted); border-left: 2px solid #bfd4f4; padding-left: 15px; margin: 19px 0 24px }
+.prose p.break { text-align: center; color: var(--muted); font: 20px/1 Georgia, serif; margin: 26px 0 13px }
+.prose .return { display: inline-block; font-size: 14px; font-weight: 500; margin-top: 28px }
+
+@media (max-width: 920px) {
+  :root { --gap: 26px; --figure: 195px }
+  main { width: calc(100% - 48px); padding-top: 25px }
+  nav { gap: 13px }
+  .intro { grid-template-columns: 1fr 238px; gap: 28px }
+}
+@media (max-width: 790px) {
+  header { display: block; padding-bottom: 10px }
+  .identity { display: flex; align-items: center; gap: 18px }
+  .email { margin: 0 }
+  nav { margin-top: 10px }
+  .intro { display: flow-root; margin: 18px 0 25px }
+  .portrait { float: right; width: 182px; margin: 2px 0 12px 24px }
+}
+@media (max-width: 640px) {
+  main { width: calc(100% - 36px); padding-top: 22px }
+  .identity { display: block }
+  .email { margin: 4px 0 0 }
+  nav { gap: 5px 12px; font-size: 12px }
+  nav a { gap: 4px }
+  nav svg { font-size: 14px }
+  .portrait { width: clamp(112px, 31vw, 158px); margin: 3px 0 8px 16px }
+  .bio { font-size: 14.5px }
+  .pieces a { grid-template-columns: 40px 1fr 16px; column-gap: 9px; min-height: 44px; font-size: 14px }
+  .pieces .medium { font-size: 0; gap: 0 }
+  .pieces time { font-size: 12px }
+  .list article { display: flex; flex-direction: column; align-items: stretch; gap: 14px }
+  figure { align-self: center; max-width: min(100%, 278px) }
+  .links { gap: 3px 12px }
+  .links a { min-height: 28px }
+  .prose { margin: 22px auto }
+  .prose h2 { font-size: 23px }
+  .prose p { font-size: 15px }
+}
+@media (max-width: 480px) {
+  nav { justify-content: space-between; gap: 4px }
+  nav a { min-height: 34px }
+  nav :is(.git, .li, .scholar) { min-width: 35px; justify-content: center }
+  nav :is(.git, .li, .scholar) svg { font-size: 18px }
+  nav :is(.git, .li, .scholar) span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
+}
